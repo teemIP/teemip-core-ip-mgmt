@@ -241,7 +241,7 @@ Dict::Add('EN US', 'English', 'English', array(
 	'Class:IPv6Subnet/Attribute:mask/Value_cidr:97' => '/97',
 	'Class:IPv6Subnet/Attribute:mask/Value_cidr:98' => '/98',
 	'Class:IPv6Subnet/Attribute:mask/Value_cidr:99' => '/99',
-	'Class:IPv6Subnet/Attribute:mask/Value_cidr:100' => '100/',
+	'Class:IPv6Subnet/Attribute:mask/Value_cidr:100' => '/100',
 	'Class:IPv6Subnet/Attribute:mask/Value_cidr:101' => '/101',
 	'Class:IPv6Subnet/Attribute:mask/Value_cidr:102' => '/102',
 	'Class:IPv6Subnet/Attribute:mask/Value_cidr:103' => '/103',
@@ -496,7 +496,7 @@ Dict::Add('EN US', 'English', 'English', array(
 	'UI:IPManagement:Action:ListIps:IPv6Subnet' => 'List & Pick IPs',
 	'UI:IPManagement:Action:ListIps:IPv6Subnet:PageTitle_Object_Class' => '%1$s - IPs',
 	'UI:IPManagement:Action:ListIps:IPv6Subnet:Title_Class_Object' => 'List of IPs within %1$s: %2$s',
-	'UI:IPManagement:Action:ListIps:IPv6Subnet:Subtitle_ListRange' => 'Subnet is too big to list all IPs in a raw. Please, select a range to display:',
+	'UI:IPManagement:Action:ListIps:IPv6Subnet:Subtitle_ListRange' => 'Subnet is too big to list all IPs in a row. Please, select a range to display:',
 	'UI:IPManagement:Action:ListIps:IPv6Subnet:FirstIP' => 'First IP of the list',
 	'UI:IPManagement:Action:ListIps:IPv6Subnet:LastIP' => 'Last IP of the list',
 
@@ -513,7 +513,7 @@ Dict::Add('EN US', 'English', 'English', array(
 	'UI:IPManagement:Action:CsvExportIps:IPv6Subnet' => 'CSV Export IPs',
 	'UI:IPManagement:Action:CsvExportIps:IPv6Subnet:PageTitle_Object_Class' => '%1$s - %2$s CSV export IPs',
 	'UI:IPManagement:Action:CsvExportIps:IPv6Subnet:Title_Class_Object' => 'CSV Export IPs of %1$s: %2$s',
-	'UI:IPManagement:Action:CsvExportIps:IPv6Subnet:Subtitle_ListRange' => 'Subnet is too big to export all IPs in a raw. Please, select a range to display:',
+	'UI:IPManagement:Action:CsvExportIps:IPv6Subnet:Subtitle_ListRange' => 'Subnet is too big to export all IPs in a row. Please, select a range to display:',
 	'UI:IPManagement:Action:CsvExportIps:IPv6Subnet:FirstIP' => 'First IP of the list',
 	'UI:IPManagement:Action:CsvExportIps:IPv6Subnet:LastIP' => 'Last IP of the list',
 
@@ -563,7 +563,7 @@ Dict::Add('EN US', 'English', 'English', array(
 	'UI:IPManagement:Action:ListIps:IPv6Range' => 'List & Pick IPs',
 	'UI:IPManagement:Action:ListIps:IPv6Range:PageTitle_Object_Class' => '%1$s - IPs',
 	'UI:IPManagement:Action:ListIps:IPv6Range:Title_Class_Object' => 'IPs within %1$s: %2$s',
-	'UI:IPManagement:Action:ListIps:IPv6Range:Subtitle_ListRange' => 'Range is too big to list all IPs in a raw. Please, select a subrange to display:',
+	'UI:IPManagement:Action:ListIps:IPv6Range:Subtitle_ListRange' => 'Range is too big to list all IPs in a row. Please, select a subrange to display:',
 	'UI:IPManagement:Action:ListIps:IPv6Range:FirstIP' => 'First IP of the list',
 	'UI:IPManagement:Action:ListIps:IPv6Range:LastIP' => 'Last IP of the list',
 
@@ -580,7 +580,7 @@ Dict::Add('EN US', 'English', 'English', array(
 	'UI:IPManagement:Action:CsvExportIps:IPv6Range' => 'CSV Export of IPs',
 	'UI:IPManagement:Action:CsvExportIps:IPv6Range:PageTitle_Object_Class' => '%1$s - %2$s CSV export of IPs',
 	'UI:IPManagement:Action:CsvExportIps:IPv6Range:Title_Class_Object' => 'CSV Export IPs of %1$s: %2$s',
-	'UI:IPManagement:Action:CsvExportIps:IPv6Range:Subtitle_ListRange' => 'Range is too big to export all IPs in a raw. Please, select a sub range to export:',
+	'UI:IPManagement:Action:CsvExportIps:IPv6Range:Subtitle_ListRange' => 'Range is too big to export all IPs in a row. Please, select a sub range to export:',
 	'UI:IPManagement:Action:CsvExportIps:IPv6Range:FirstIP' => 'First IP of the list',
 	'UI:IPManagement:Action:CsvExportIps:IPv6Range:LastIP' => 'Last IP of the list',
 
