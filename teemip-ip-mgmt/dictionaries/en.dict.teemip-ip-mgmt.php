@@ -1065,7 +1065,7 @@ Dict::Add('EN US', 'English', 'English', array(
 	'UI:IPManagement:Action:ListIps:IPv4Subnet' => 'List & Pick IPs',
 	'UI:IPManagement:Action:ListIps:IPv4Subnet:PageTitle_Object_Class' => '%1$s - IPs',
 	'UI:IPManagement:Action:ListIps:IPv4Subnet:Title_Class_Object' => 'List of IPs within %1$s: %2$s',
-	'UI:IPManagement:Action:ListIps:IPv4Subnet:Subtitle_ListRange' => 'Subnet is too big to list all IPs in a raw. Please, select a range to display:',
+	'UI:IPManagement:Action:ListIps:IPv4Subnet:Subtitle_ListRange' => 'Subnet is too big to list all IPs in a row. Please, select a range to display:',
 	'UI:IPManagement:Action:ListIps:IPv4Subnet:FirstIP' => 'First IP of the list',
 	'UI:IPManagement:Action:ListIps:IPv4Subnet:LastIP' => 'Last IP of the list',
 
@@ -1125,7 +1125,7 @@ Dict::Add('EN US', 'English', 'English', array(
 	'UI:IPManagement:Action:CsvExportIps:IPv4Subnet' => 'CSV Export IPs',
 	'UI:IPManagement:Action:CsvExportIps:IPv4Subnet:PageTitle_Object_Class' => '%1$s - %2$s CSV export IPs',
 	'UI:IPManagement:Action:CsvExportIps:IPv4Subnet:Title_Class_Object' => 'CSV Export IPs of %1$s: %2$s',
-	'UI:IPManagement:Action:CsvExportIps:IPv4Subnet:Subtitle_ListRange' => 'Subnet is too big to export all IPs in a raw. Please, select a range to display:',
+	'UI:IPManagement:Action:CsvExportIps:IPv4Subnet:Subtitle_ListRange' => 'Subnet is too big to export all IPs in a row. Please, select a range to display:',
 	'UI:IPManagement:Action:CsvExportIps:IPv4Subnet:FirstIP' => 'First IP of the list',
 	'UI:IPManagement:Action:CsvExportIps:IPv4Subnet:LastIP' => 'Last IP of the list',
 
@@ -1201,7 +1201,7 @@ Dict::Add('EN US', 'English', 'English', array(
 	'UI:IPManagement:Action:ListIps:IPv4Range' => 'List & Pick IPs',
 	'UI:IPManagement:Action:ListIps:IPv4Range:PageTitle_Object_Class' => '%1$s - IPs',
 	'UI:IPManagement:Action:ListIps:IPv4Range:Title_Class_Object' => 'List of IPs within %1$s: %2$s',
-	'UI:IPManagement:Action:ListIps:IPv4Range:Subtitle_ListRange' => 'Range is too big to list all IPs in a raw. Please, select a sub range to display:',
+	'UI:IPManagement:Action:ListIps:IPv4Range:Subtitle_ListRange' => 'Range is too big to list all IPs in a row. Please, select a sub range to display:',
 	'UI:IPManagement:Action:ListIps:IPv4Range:FirstIP' => 'First IP of the list',
 	'UI:IPManagement:Action:ListIps:IPv4Range:LastIP' => 'Last IP of the list',
 
@@ -1218,7 +1218,7 @@ Dict::Add('EN US', 'English', 'English', array(
 	'UI:IPManagement:Action:CsvExportIps:IPv4Range' => 'CSV Export of IPs',
 	'UI:IPManagement:Action:CsvExportIps:IPv4Range:PageTitle_Object_Class' => '%1$s - %2$s CSV export of IPs',
 	'UI:IPManagement:Action:CsvExportIps:IPv4Range:Title_Class_Object' => 'CSV Export IPs of %1$s: %2$s',
-	'UI:IPManagement:Action:CsvExportIps:IPv4Range:Subtitle_ListRange' => 'Range is too big to export all IPs in a raw. Please, select a sub range to export:',
+	'UI:IPManagement:Action:CsvExportIps:IPv4Range:Subtitle_ListRange' => 'Range is too big to export all IPs in a row. Please, select a sub range to export:',
 	'UI:IPManagement:Action:CsvExportIps:IPv4Range:FirstIP' => 'First IP of the list',
 	'UI:IPManagement:Action:CsvExportIps:IPv4Range:LastIP' => 'Last IP of the list',
 

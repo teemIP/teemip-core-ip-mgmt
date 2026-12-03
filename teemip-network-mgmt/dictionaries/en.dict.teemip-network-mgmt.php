@@ -434,7 +434,7 @@ Dict::Add('EN US', 'English', 'English', array(
 	'UI:IPManagement:Action:Delegate:Domain:NoOtherOrg' => 'There is no other organization than domain\'s organization!',
 	'UI:IPManagement:Action:Delegate:Domain:IsDelegated' => 'The domain is already delegated!',
 	'UI:IPManagement:Action:Delegate:Domain:CannotBeDelegated' => 'Domain cannot be delegated: %1$s',
-	'UI:IPManagement:Action:Delegate:Domain:NoChangeOfOrganization' => 'Organization to delegate the domain to cannot be the same as the domain\s one!',
+	'UI:IPManagement:Action:Delegate:Domain:NoChangeOfOrganization' => 'Organization to delegate the domain to cannot be the same as the domain\'s one!',
 	'UI:IPManagement:Action:Delegate:Domain:HasHosts' => 'Domain has hosts!',
 	'UI:IPManagement:Action:Delegate:Domain:HasSubDomains' => 'Domain has sub-domains!',
 	'UI:IPManagement:Action:Delegate:Domain:HasZones' => 'Zones are referring to the domain!',

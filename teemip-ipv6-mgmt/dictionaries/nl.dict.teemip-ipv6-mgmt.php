@@ -241,7 +241,7 @@ Dict::Add('NL NL', 'Dutch', 'Nederlands', array(
 	'Class:IPv6Subnet/Attribute:mask/Value_cidr:97' => '/97',
 	'Class:IPv6Subnet/Attribute:mask/Value_cidr:98' => '/98',
 	'Class:IPv6Subnet/Attribute:mask/Value_cidr:99' => '/99',
-	'Class:IPv6Subnet/Attribute:mask/Value_cidr:100' => '100/',
+	'Class:IPv6Subnet/Attribute:mask/Value_cidr:100' => '/100',
 	'Class:IPv6Subnet/Attribute:mask/Value_cidr:101' => '/101',
 	'Class:IPv6Subnet/Attribute:mask/Value_cidr:102' => '/102',
 	'Class:IPv6Subnet/Attribute:mask/Value_cidr:103' => '/103',
