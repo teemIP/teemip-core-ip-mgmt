@@ -304,3 +304,14 @@ Dict::Add('IT IT', 'Italian', 'Italiano', array(
     'UI:Action:DisplayTree:DelegatedItems:folded' => 'Riduci i nodi delegati',
     'UI:Action:DisplayTree:DelegatedItems:unfolded' => 'Espandi i nodi delegati',
 ));
+
+//
+// Class: lnkContactToFunctionalCI
+//
+
+Dict::Add('IT IT', 'Italian', 'Italiano', array(
+	'Class:lnkContactToFunctionalCI/Attribute:role_id' => 'Ruolo',
+	'Class:lnkContactToFunctionalCI/Attribute:role_id+' => '',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name' => 'Nome del ruolo',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name+' => '',
+));

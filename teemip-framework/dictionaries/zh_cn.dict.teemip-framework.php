@@ -285,3 +285,14 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', array(
 	'UI:IPManagement:Action:Modify:GlobalConfig' => '这些全局IP设置可能会被该操作覆盖。',
 	'UI:IPManagement:Action:New:IPUsage:AlreadyExists' => '已存在具有相同名称的IP地址用途！',
 ));
+
+//
+// Class: lnkContactToFunctionalCI
+//
+
+Dict::Add('ZH CN', 'Chinese', '简体中文', array(
+	'Class:lnkContactToFunctionalCI/Attribute:role_id' => '角色',
+	'Class:lnkContactToFunctionalCI/Attribute:role_id+' => '',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name' => '角色名称',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name+' => '',
+));
