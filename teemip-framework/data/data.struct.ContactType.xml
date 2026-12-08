@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Set>
+	<ContactType alias="ContactType" id="1">
+		<name>Owner</name>
+	</ContactType>
+	<ContactType alias="ContactType" id="2">
+		<name>Technical contact</name>
+	</ContactType>
+</Set>
