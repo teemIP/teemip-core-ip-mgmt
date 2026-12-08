@@ -305,3 +305,14 @@ Dict::Add('NL NL', 'Dutch', 'Nederlands', array(
     'UI:Action:DisplayTree:DelegatedItems:folded' => 'Gedelegeerde knooppunten inklappen',
     'UI:Action:DisplayTree:DelegatedItems:unfolded' => 'Gedelegeerde knooppunten uitklappen',
 ));
+
+//
+// Class: lnkContactToFunctionalCI
+//
+
+Dict::Add('NL NL', 'Dutch', 'Nederlands', array(
+	'Class:lnkContactToFunctionalCI/Attribute:role_id' => 'Rol',
+	'Class:lnkContactToFunctionalCI/Attribute:role_id+' => '',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name' => 'Naam rol',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name+' => '',
+));
