@@ -6,7 +6,7 @@
 
 SetupWebPage::AddModule(
 	__FILE__, // Path to the current file, all other file names are relative to the directory containing this file
-	'teemip-framework/3.3.0',
+	'teemip-framework/3.3.1',
 	array(
 		// Identification
 		//
@@ -20,6 +20,7 @@ SetupWebPage::AddModule(
 		),
 		'mandatory' => true,
 		'visible' => false,
+		'installer' => 'TeemIpFrameworkInstaller',
 
 		// Components
 		//
@@ -57,3 +58,35 @@ SetupWebPage::AddModule(
 		),
 	)
 );
+
+if (!class_exists('TeemIpFrameworkInstaller')) {
+	// Module installation handler
+	//
+	class TeemIpFrameworkInstaller extends ModuleInstallerAPI
+	{
+		/**
+		 * Handler called after the creation/update of the database schema
+		 *
+		 * @param $oConfiguration Config The new configuration of the application
+		 * @param $sPreviousVersion string Previous version number of the module (empty string in case of first install)
+		 * @param $sCurrentVersion string Current version number of the module
+		 */
+		public static function AfterDatabaseCreation(Config $oConfiguration, $sPreviousVersion, $sCurrentVersion)
+		{
+			// Load contact roles used on links between contacts and CIs (Owner, Technical contact)
+			// Names are in English only, as the contact types delivered by iTop.
+			// Existing roles are reconciled on their name, so they are not duplicated.
+			if (version_compare($sPreviousVersion, $sCurrentVersion, '!=')) {
+				$sFileName = dirname(__FILE__).'/data/data.struct.ContactType.xml';
+				SetupLog::Info("Module teemip-framework: loading contact roles from $sFileName");
+
+				CMDBObject::SetTrackInfo('Initialization');
+				$oMyChange = CMDBObject::GetCurrentChange();
+				$oDataLoader = new XMLDataLoader();
+				$oDataLoader->StartSession($oMyChange);
+				$oDataLoader->LoadFile($sFileName, false, true);
+				$oDataLoader->EndSession();
+			}
+		}
+	}
+}
