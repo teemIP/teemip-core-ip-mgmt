@@ -304,3 +304,14 @@ Dict::Add('ES CR', 'Spanish', 'Español, Castellano', array(
     'UI:Action:DisplayTree:DelegatedItems:folded' => 'Doblar nodos delegados',
     'UI:Action:DisplayTree:DelegatedItems:unfolded' => 'Explandir nodos delegados',
 ));
+
+//
+// Class: lnkContactToFunctionalCI
+//
+
+Dict::Add('ES CR', 'Spanish', 'Español, Castellano', array(
+	'Class:lnkContactToFunctionalCI/Attribute:role_id' => 'Rol',
+	'Class:lnkContactToFunctionalCI/Attribute:role_id+' => '',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name' => 'Nombre del rol',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name+' => '',
+));

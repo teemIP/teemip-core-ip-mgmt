@@ -305,3 +305,14 @@ Dict::Add('EN US', 'English', 'English', array(
     'UI:Action:DisplayTree:DelegatedItems:folded' => 'Fold delegated nodes',
     'UI:Action:DisplayTree:DelegatedItems:unfolded' => 'Unfold delegated nodes',
 ));
+
+//
+// Class: lnkContactToFunctionalCI
+//
+
+Dict::Add('EN US', 'English', 'English', array(
+	'Class:lnkContactToFunctionalCI/Attribute:role_id' => 'Role',
+	'Class:lnkContactToFunctionalCI/Attribute:role_id+' => '',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name' => 'Role name',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name+' => '',
+));

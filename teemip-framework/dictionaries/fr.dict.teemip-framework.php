@@ -304,3 +304,14 @@ Dict::Add('FR FR', 'French', 'Français', array(
     'UI:Action:DisplayTree:DelegatedItems:folded' => 'Replier les noeuds délégués',
     'UI:Action:DisplayTree:DelegatedItems:unfolded' => 'Déplier les noeuds délégués',
 ));
+
+//
+// Class: lnkContactToFunctionalCI
+//
+
+Dict::Add('FR FR', 'French', 'Français', array(
+	'Class:lnkContactToFunctionalCI/Attribute:role_id' => 'Rôle',
+	'Class:lnkContactToFunctionalCI/Attribute:role_id+' => '',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name' => 'Nom du rôle',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name+' => '',
+));

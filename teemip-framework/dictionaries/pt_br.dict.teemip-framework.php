@@ -304,3 +304,14 @@ Dict::Add('PT BR', 'Brazilian', 'Brazilian', array(
     'UI:Action:DisplayTree:DelegatedItems:folded' => 'Recolher nós delegados',
     'UI:Action:DisplayTree:DelegatedItems:unfolded' => 'Expandir nós delegados',
 ));
+
+//
+// Class: lnkContactToFunctionalCI
+//
+
+Dict::Add('PT BR', 'Brazilian', 'Brazilian', array(
+	'Class:lnkContactToFunctionalCI/Attribute:role_id' => 'Função',
+	'Class:lnkContactToFunctionalCI/Attribute:role_id+' => '',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name' => 'Nome da função',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name+' => '',
+));

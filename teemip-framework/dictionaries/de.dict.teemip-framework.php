@@ -304,3 +304,14 @@ Dict::Add('DE DE', 'German', 'Deutsch', array(
     'UI:Action:DisplayTree:DelegatedItems:folded' => 'Delegiertenknoten falten',
     'UI:Action:DisplayTree:DelegatedItems:unfolded' => 'Delegiertenknoten erweitern',
 ));
+
+//
+// Class: lnkContactToFunctionalCI
+//
+
+Dict::Add('DE DE', 'German', 'Deutsch', array(
+	'Class:lnkContactToFunctionalCI/Attribute:role_id' => 'Rolle',
+	'Class:lnkContactToFunctionalCI/Attribute:role_id+' => '',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name' => 'Rollenname',
+	'Class:lnkContactToFunctionalCI/Attribute:role_name+' => '',
+));
