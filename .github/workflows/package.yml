@@ -1,0 +1,12 @@
+name: Package extension
+
+on:
+  push:
+    tags: ['*']
+
+jobs:
+  package:
+    if: vars.TEEMIP_PACKAGE != 'false'
+    uses: teemIP/.github/.github/workflows/package-extension.yml@main
+    permissions:
+      contents: write
